@@ -1,0 +1,14 @@
+twitter:
+  username               : &twitter "junteng88716710"
+
+social:
+  type                   : Person # Person or Organization (defaults to Person)
+  name                   : Junteng Liu # If the user or organization name differs from the site's name
+  links: # An array of links to social media profiles
+    - "https://github.com/Vicent0205"
+    - "https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate"
+    - "https://twitter.com/junteng88716710"
+
+author:
+  name                     : &name "Junteng Liu"
+  description              : &description "Junteng Liu's personal academic website"
